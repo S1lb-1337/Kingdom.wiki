@@ -1,11 +1,11 @@
 # Crafts
-## [Armor crafting](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#armor-crafting-1)
-## [Saber crafting](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#saber-crafting-1)
-## [Chain armor crafting](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#chain-armor)
-## [Silver armor crafting](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#silver-armor)
-## [Varios crafting](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#various-crafting)
-## [Tools crafting](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#tools-crafting-1)
-## Armor crafting
+## [Armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#armor-crafting-1)
+## [Saber recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#saber-crafting-1)
+## [Chain armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#chain-armor)
+## [Silver armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#silver-armor)
+## [Varios recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#various-crafting)
+## [Tools recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#tools-crafting-1)
+## Armor recipes
 ### Chain armor
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243618025362423849/image.png?ex=6652210a&is=6650cf8a&hm=59a7c8b9f1f84487058c15805bcbb3cb03be247304cfd8b54b1594ca508db847&)
 
@@ -24,15 +24,15 @@
 
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243617431012904960/image.png?ex=6652207c&is=6650cefc&hm=c59d10e96eefa450aff6acb3f2a4c6a017a9a08b2efb568c341fb33c3a1f66a8&)
 
-### Saber crafting
+### Saber recipes
 ![Silver saber](https://cdn.discordapp.com/attachments/1030543414091055114/1243628083941212300/image.png?ex=66522a68&is=6650d8e8&hm=bba6c937e2987c912faf3bf8677d4f4a2da3f64b5ec8c4ab074b883ff72c6289&)
 
 ![Iron saber](https://cdn.discordapp.com/attachments/1030543414091055114/1243628252967473172/image.png?ex=66522a91&is=6650d911&hm=b27e0dffa6a11ba47db3c2d12fae5e357bb19c94af3e435d804f6896555bac1c&)
 
-## Tools crafting
+## Tools recipes
 ### Hammer
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243632562526617611/image.png?ex=66522e94&is=6650dd14&hm=ba7d1abf2eebfde258403cdf96e64a53527617087d755debefe74c269fa757f9&)
 
-## Various crafting
+## Various recipes
 ### Anvil
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243632346868219957/image.png?ex=66522e61&is=6650dce1&hm=dd815edf1b7b0567310ef6cda64f3fb2d32b5b49afeb02ab396d7b1ee99e7c96&)
