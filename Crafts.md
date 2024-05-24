@@ -3,7 +3,7 @@
 ## [Saber recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#saber-recipes)
 ## [Chain armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#chain-armor-recipes)
 ## [Silver armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#silver-armor-recipes)
-## [Varios recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#varios-recipes)
+## [Different recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#varios-recipes)
 ## [Tools recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#tools-recipes)
 ## Armor recipes
 ### Chain armor
@@ -33,6 +33,6 @@
 ### Hammer
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243632562526617611/image.png?ex=66522e94&is=6650dd14&hm=ba7d1abf2eebfde258403cdf96e64a53527617087d755debefe74c269fa757f9&)
 
-## Various recipes
+## Different recipes
 ### Anvil
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243632346868219957/image.png?ex=66522e61&is=6650dce1&hm=dd815edf1b7b0567310ef6cda64f3fb2d32b5b49afeb02ab396d7b1ee99e7c96&)
