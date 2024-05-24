@@ -1,10 +1,10 @@
 # Crafts
-## [Armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#armor-crafting-1)
-## [Saber recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#saber-crafting-1)
-## [Chain armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#chain-armor)
-## [Silver armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#silver-armor)
-## [Varios recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#various-crafting)
-## [Tools recipes](https://github.com/C1lb/Kingdom/wiki/Crafts/_edit#tools-crafting-1)
+## [Armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#saber-recipes)
+## [Saber recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#saber-recipes)
+## [Chain armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#chain-armor-recipes)
+## [Silver armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#silver-armor-recipes)
+## [Varios recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#varios-recipes)
+## [Tools recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#tools-recipes)
 ## Armor recipes
 ### Chain armor
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243618025362423849/image.png?ex=6652210a&is=6650cf8a&hm=59a7c8b9f1f84487058c15805bcbb3cb03be247304cfd8b54b1594ca508db847&)
