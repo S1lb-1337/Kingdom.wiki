@@ -3,7 +3,7 @@
 ## [Saber recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#saber-recipes)
 ## [Chain armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#chain-armor-recipes)
 ## [Silver armor recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#silver-armor-recipes)
-## [Different recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#varios-recipes)
+## [Different recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#different-recipes-1)
 ## [Tools recipes](https://github.com/C1lb/Kingdom/wiki/Crafts#tools-recipes)
 ## Armor recipes
 ### Chain armor
