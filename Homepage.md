@@ -1,1 +1,1 @@
-Welcome to the Kingdom wiki!
+# Welcome to the Kingdom wiki!
