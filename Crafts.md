@@ -16,13 +16,13 @@
 ![](https://cdn.discordapp.com/attachments/1030543414091055114/1243618510618235022/image.png?ex=6652217e&is=6650cffe&hm=eab4c9a104059a9e3c52cd0348af0e0cb1a50dbeb0de929f89b80b58aceccf88&)
 
 ### Silver armor
-![](https://cdn.discordapp.com/attachments/1030543414091055114/1243617508288630804/image.png?ex=6652208f&is=6650cf0f&hm=22a7b6e80e6816d80d771cc1454a16e03f64c0daaac0fd0d3b28255a719bb071&)
+![](https://cdn.discordapp.com/attachments/1030543414091055114/1243617508288630804/image.png?ex=665ea6cf&is=665d554f&hm=a280500b63964ce524aab39034105eeaf43ee8dcf39cd10f3a5d4c155c5f05bd&)
 
-![](https://cdn.discordapp.com/attachments/1030543414091055114/1243617661896753199/image.png?ex=665220b3&is=6650cf33&hm=f260e058339ed8c2e7295fb21812325a981af2770ae1bfb52809315be0d9068c&)
+![](https://cdn.discordapp.com/attachments/1030543414091055114/1243617661896753199/image.png?ex=665ea6f3&is=665d5573&hm=bd15e5dc60657f8163396d0949cd887aafd46b551984601eb19ecbaf365fe624&)
 
-![](https://cdn.discordapp.com/attachments/1030543414091055114/1243624725570392235/image.png?ex=66522748&is=6650d5c8&hm=1c276a679db578f840277f05e9ce4d5471b815b4b2b3c9949a4864919eb664db&)
+![](https://cdn.discordapp.com/attachments/1030543414091055114/1243624725570392235/image.png?ex=665ead88&is=665d5c08&hm=20ce6fdb6658d849bf2d5ec9640a2efc03677ca746946a51da2c299ecaad5306&)
 
-![](https://cdn.discordapp.com/attachments/1030543414091055114/1243617431012904960/image.png?ex=6652207c&is=6650cefc&hm=c59d10e96eefa450aff6acb3f2a4c6a017a9a08b2efb568c341fb33c3a1f66a8&)
+![](https://cdn.discordapp.com/attachments/1030543414091055114/1243617431012904960/image.png?ex=665ea6bc&is=665d553c&hm=8db8d80e0dea6532a2a2a739e855ac99abb56e39681d5ba10474c006cbe5f918&)
 
 ### Saber recipes
 ![Silver saber](https://cdn.discordapp.com/attachments/1030543414091055114/1243628083941212300/image.png?ex=66522a68&is=6650d8e8&hm=bba6c937e2987c912faf3bf8677d4f4a2da3f64b5ec8c4ab074b883ff72c6289&)
@@ -35,4 +35,4 @@
 
 ## Different recipes
 ### Anvil
-![](https://cdn.discordapp.com/attachments/1030543414091055114/1243632346868219957/image.png?ex=66522e61&is=6650dce1&hm=dd815edf1b7b0567310ef6cda64f3fb2d32b5b49afeb02ab396d7b1ee99e7c96&)
+![](https://cdn.discordapp.com/attachments/1030543414091055114/1243632346868219957/image.png?ex=665eb4a1&is=665d6321&hm=cb163295d14ee753a895de6c9c5f9eeaa2d66b958d1dd02afb7599353462fafd&)
