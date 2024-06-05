@@ -1,2 +1,2 @@
 # Welcome to the Kingdom mod wiki!
-## [Crafts](https://github.com/C1lb/Kingdom/wiki/Crafts)
+## [Crafts mod version 1.0](https://github.com/C1lb/Kingdom/wiki/Crafts)
